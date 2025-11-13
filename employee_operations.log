@@ -1,0 +1,18 @@
+2025-11-13 08:33:25,335 - INFO - Database connected successfully.
+2025-11-13 08:33:25,339 - INFO - Employee table created successfully.
+2025-11-13 08:33:25,341 - INFO - Employee 'John Doe' inserted successfully.
+2025-11-13 08:33:25,344 - INFO - Employee 'Harsha' inserted successfully.
+2025-11-13 08:33:25,346 - INFO - Fetched all employee records successfully.
+2025-11-13 08:33:25,350 - INFO - Employee ID 1 updated successfully.
+2025-11-13 08:33:25,354 - INFO - Employee ID 2 deleted successfully.
+2025-11-13 08:33:25,355 - INFO - Fetched all employee records successfully.
+2025-11-13 08:33:25,355 - INFO - Database connection closed.
+2025-11-13 08:35:42,404 - INFO - Database connected successfully.
+2025-11-13 08:35:42,405 - INFO - Employee table created successfully.
+2025-11-13 08:35:42,408 - INFO - Employee 'John Doe' inserted successfully.
+2025-11-13 08:35:42,411 - INFO - Employee 'Harsha' inserted successfully.
+2025-11-13 08:35:42,411 - INFO - Fetched all employee records successfully.
+2025-11-13 08:35:42,414 - INFO - Employee ID 1 updated successfully.
+2025-11-13 08:35:42,414 - INFO - Employee ID 2 deleted successfully.
+2025-11-13 08:35:42,415 - INFO - Fetched all employee records successfully.
+2025-11-13 08:35:42,416 - INFO - Database connection closed.
